@@ -29,7 +29,7 @@
                         </div>
                     </div>
                     <div class="card-footer">
-                    <a href="/stock.html?id=${book.kodeBarang}" class="btn btn-sm btn-primary rounded-pill">Detail</a>
+                    <a href="https://wirawancandra631.github.io/tugas-1-pemrograman-berbasis-web.github.io/stock.html?id=${book.kodeBarang}" class="btn btn-sm btn-primary rounded-pill">Detail</a>
                     </div>
                 </div>
             </div>`;
