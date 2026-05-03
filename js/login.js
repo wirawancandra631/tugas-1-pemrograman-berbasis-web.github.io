@@ -9,7 +9,7 @@ function handleLogin() {
     );
   });
   if (userLogin) {
-    window.location.href = "dashboard.html";
+    window.location.href = "https://wirawancandra631.github.io/tugas-1-pemrograman-berbasis-web.github.io/dashboard.html";
   } else {
     alert("Login gagal perikasa email dan password");
   }
