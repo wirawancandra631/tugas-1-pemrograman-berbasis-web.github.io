@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktik Sitta Web</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="row vh-100 d-flex align-items-center justify-content-center">
+        <div class="col-md-5 col-10 mx-auto my-5">
+          <div class="card">
+            <div class="card-header"><h3>Selamat Datang</h3></div>
+            <div class="card-body">
+              <form action="" id="form-login">
+                <div class="my-3">
+                  <div class="input-group">
+                    <span class="input-group-text"
+                      ><i class="bi bi-envelope"></i
+                    ></span>
+                    <input
+                      type="email"
+                      id="email"
+                      class="form-control"
+                      required
+                      placeholder="Email"
+                      autofocus
+                    />
+                  </div>
+                </div>
+
+                <div class="my-3">
+                  <div class="input-group">
+                    <span class="input-group-text"
+                      ><i class="bi bi-key"></i
+                    ></span>
+                    <input
+                      type="password"
+                      id="password"
+                      class="form-control"
+                      required
+                      placeholder="*****"
+                    />
+                  </div>
+                </div>
+                <div class="my-3">
+                  <a
+                    href="#"
+                    data-bs-toggle="modal"
+                    data-bs-target="#modal-forget-password"
+                    class="text-end d-block"
+                    >Lupa password</a
+                  >
+                </div>
+                <div class="my-3">
+                  <button type="submit" class="btn btn-warning d-block w-100">
+                    LOGIN
+                  </button>
+                </div>
+                <div class="my-3">
+                  <small class="text-center d-block"
+                    >Belum punya akun
+                    <a
+                      href="#"
+                      data-bs-toggle="modal"
+                      data-bs-target="#modal-registrasi"
+                      >daftar</a
+                    ></small
+                  >
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal" id="modal-forget-password">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4>Lupa Password ?</h4>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <div class="alert alert-warning">
+              Lupa password akun silahkan kontak <a href="">admin</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="modal" id="modal-registrasi">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h4>Registrasi Akun</h4>
+            <button
+              type="button"
+              class="btn-close"
+              data-bs-dismiss="modal"
+            ></button>
+          </div>
+          <div class="modal-body">
+            <form action="">
+              <div class="my-3">
+                <div class="input-group">
+                  <span class="input-group-text"
+                    ><i class="bi bi-envelope"></i
+                  ></span>
+                  <input
+                    type="email"
+                    class="form-control"
+                    required
+                    placeholder="Email"
+                    autofocus
+                  />
+                </div>
+              </div>
+
+              <div class="my-3">
+                <div class="input-group">
+                  <span class="input-group-text"
+                    ><i class="bi bi-key"></i
+                  ></span>
+                  <input
+                    type="password"
+                    class="form-control"
+                    required
+                    placeholder="*****"
+                  />
+                </div>
+              </div>
+
+              <div class="my-3">
+                <button type="submit" class="btn btn-success d-block w-100">
+                  REGISTRASI
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="/js/data.js"></script>
+    <script src="/js/login.js"></script>
+  </body>
+</html>
