@@ -16,7 +16,7 @@
     />
     <link rel="stylesheet" href="css/style.css" />
   </head>
-  <body>
+  <body id="root">
     <nav class="navbar navbar-expand-lg bg-primary">
       <div class="container-fluid">
         <a class="navbar-brand text-white" href="#">PRAKTIK WEB SITTA</a>
@@ -79,13 +79,14 @@
           <h3>Tracking Bahan Ajar</h3>
         </div>
         <div class="col-md-12 col-10 mt-3">
-          <form action="" class="d-flex" id="form-search">
+          <form action="" class="d-flex" id="form-search" @submit.prevent="handleSearchPacket">
             <input
               type="search"
               name="search"
               id="nomor-do"
               class="form-control"
               placeholder="Cari Berdasarkan Nomor DO"
+              v-model="nomorDo"
             />
             <button type="submit" class="btn btn-primary text-white mx-2">
               Search
@@ -96,7 +97,8 @@
           <div class="card">
             <div class="card-body">
               <p>Informasi Paket</p>
-              <div id="table-info-tracking">
+              <packet-detail-component :find-packet="packetDetail" v-if="packetDetail"></packet-detail-component>
+              <div id="table-info-tracking" v-else>
                 <div class="p-5">
                   <p class="text-center">LACAK PAKET ANDA</p>
                 </div>
@@ -110,7 +112,8 @@
             <div class="card-body">
               <p>Perjalanan Paket</p>
               <div id="timeline-container">
-                <div class="p-5">
+                <time-line-component v-if="timeLineDetail" v-for="timeline in timeLineDetail" :find-time-line="timeline"></time-line-component>
+                <div class="p-5" v-else>
                   <p class="text-center">PANTAU PERJALANAN PAKET ANDA</p>
                 </div>
               </div>
@@ -125,7 +128,9 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-    <script src="js/data.js"></script>
+    <!-- <script src="js/data.js"></script> -->
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
     <script src="js/tracking.js"></script>
   </body>
 </html>

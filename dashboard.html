@@ -15,7 +15,7 @@
       href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
     />
   </head>
-  <body>
+  <body id="root">
     <nav class="navbar navbar-expand-lg bg-primary">
       <div class="container-fluid">
         <a class="navbar-brand text-white" href="#">PRAKTIK WEB SITTA</a>
@@ -78,9 +78,7 @@
         </div>
       </div>
       <div class="row" id="container-card">
-        <div class="spinner-border" role="status">
-          <span class="visually-hidden">Loading...</span>
-        </div>
+        <card-book v-for="book in dataBahanAjar" :cover="book.cover" :kode-barang="book.kodeBarang" :kode-lokasi="book.kodeLokasi" :nama-barang="book.namaBarang" :jenis-barang="book.jenisBarang" :edisi="book.edisi" :stok="book.stok"></card-book>
       </div>
     </div>
     <script
@@ -88,7 +86,9 @@
       integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
       crossorigin="anonymous"
     ></script>
-    <script src="js/data.js"></script>
+        <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+
+    <!-- <script src="js/data.js"></script> -->
     <script src="js/dashboard.js">
     
     </script>
